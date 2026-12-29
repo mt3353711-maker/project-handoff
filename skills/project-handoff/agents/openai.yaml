@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨工具项目交接"
+  short_description: "在 Codex、DeepSeek Harness 和 Antigravity 之间记录进度并接续开发"
+  default_prompt: "使用 $project-handoff 初始化或升级当前项目的跨工具交接，保留已有规范，记录停点、验证结果和下一步。"
